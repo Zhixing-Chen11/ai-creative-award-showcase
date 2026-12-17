@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI创意应用科普挑战赛 · 获奖名单与作品展示</title>
+  <meta name="description" content="AI创意应用科普挑战赛获奖名单与作品展示。查看一等奖、二等奖、三等奖及优秀奖获得者，点击卡片即可打开对应作品。">
+  <meta name="theme-color" content="#080d18">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://zhixing-chen11.github.io/ai-creative-award-showcase/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://zhixing-chen11.github.io/ai-creative-award-showcase/">
+  <meta property="og:title" content="AI创意应用科普挑战赛 · 获奖作品展">
+  <meta property="og:description" content="获奖名单与作品展示，点击卡片即可打开作品。">
+  <meta property="og:image" content="https://zhixing-chen11.github.io/ai-creative-award-showcase/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI创意应用科普挑战赛获奖作品展">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI创意应用科普挑战赛 · 获奖作品展">
+  <meta name="twitter:description" content="获奖名单与作品展示，点击卡片即可打开作品。">
+  <meta name="twitter:image" content="https://zhixing-chen11.github.io/ai-creative-award-showcase/og-cover.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23080D18'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23D9B36C' stroke-width='1.5'/%3E%3Cpath d='M32 17.5c.7 8.2 4.8 12.3 13 13-8.2.7-12.3 4.8-13 13-.7-8.2-4.8-12.3-13-13 8.2-.7 12.3-4.8 13-13Z' fill='%23E8C47C'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --ink: #080d18;
+      --ink-2: #0d1628;
+      --ink-3: #14213a;
+      --paper: #f4efe4;
+      --paper-light: #fbf8f1;
+      --card: #fffdf8;
+      --text: #151c2b;
+      --muted: #5f6674;
+      --muted-light: rgba(247, 243, 233, .64);
+      --line: rgba(21, 28, 43, .11);
+      --line-light: rgba(255, 255, 255, .1);
+      --gold: #d9b36c;
+      --gold-light: #f0d59d;
+      --gold-deep: #b48234;
+      --gold-soft: #f4e7cd;
+      --gold-ink: #74501a;
+      --silver: #70839b;
+      --silver-soft: #e7edf4;
+      --silver-ink: #3d5268;
+      --bronze: #a96f4e;
+      --bronze-soft: #f4e5da;
+      --bronze-ink: #77472a;
+      --jade: #3f8577;
+      --jade-soft: #e2f0ec;
+      --jade-ink: #245a50;
+      --font-display: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STZhongsong", "SimSun", Georgia, serif;
+      --font-body: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      --font-latin: Georgia, "Times New Roman", serif;
+      --max-width: 1240px;
+      --gutter: clamp(20px, 4.2vw, 56px);
+      --header-height: 72px;
+      --radius: 22px;
+      --ease-out: cubic-bezier(.16, 1, .3, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body::selection { background: var(--gold); color: var(--ink); }
+    a { color: inherit; }
+    button { font: inherit; }
+    svg { display: block; }
+    .container { width: min(calc(100% - (var(--gutter) * 2)), var(--max-width)); margin-inline: auto; }
+    .svg-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .icon { width: 1em; height: 1em; flex: none; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    .skip-link {
+      position: fixed; left: 16px; top: -80px; z-index: 1000;
+      padding: 12px 18px; border-radius: 10px;
+      background: var(--gold-light); color: var(--ink);
+      font-weight: 700; text-decoration: none;
+      transition: top .2s ease;
+    }
+    .skip-link:focus { top: 14px; outline: 3px solid #fff; outline-offset: 3px; }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+
+    /* Top navigation */
+    .topbar {
+      position: fixed; inset: 0 0 auto 0; z-index: 100;
+      height: var(--header-height);
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+      padding-inline: var(--gutter);
+      color: #f8f4ea;
+      background: rgba(8, 13, 24, .58);
+      border-bottom: 1px solid rgba(255, 255, 255, .06);
+      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px);
+      transition: background .3s ease, border-color .3s ease;
+    }
+    .topbar.is-scrolled {
+      background: rgba(8, 13, 24, .9);
+      border-color: rgba(255, 255, 255, .1);
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 12px;
+      min-height: 44px; text-decoration: none; white-space: nowrap;
+      font-size: .92rem; font-weight: 600; letter-spacing: .06em;
+    }
+    .brand-mark {
+      width: 34px; height: 34px; flex: none;
+      display: grid; place-items: center;
+      color: var(--gold-light);
+      border: 1px solid rgba(217, 179, 108, .55);
+      border-radius: 50%;
+      background: rgba(217, 179, 108, .08);
+    }
+    .brand-mark .icon { width: 20px; height: 20px; }
+    .top-nav { display: flex; align-items: center; gap: 8px; }
+    .nav-link, .nav-share {
+      min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 0 16px; border-radius: 999px;
+      color: rgba(248, 244, 234, .88); text-decoration: none;
+      font-size: .86rem; letter-spacing: .04em;
+      transition: color .2s ease, background .2s ease, border-color .2s ease;
+    }
+    .nav-link:hover { color: #fff; background: rgba(255, 255, 255, .07); }
+    .nav-share {
+      border: 1px solid rgba(255, 255, 255, .18);
+      background: rgba(255, 255, 255, .07);
+      cursor: pointer;
+    }
+    .nav-share:hover { background: rgba(255, 255, 255, .13); border-color: rgba(240, 213, 157, .55); color: #fff; }
+    .nav-share .icon { width: 17px; height: 17px; }
+
+    /* Hero */
+    .hero {
+      position: relative; isolation: isolate; overflow: hidden;
+      min-height: 100vh; min-height: 100svh;
+      display: flex; flex-direction: column;
+      background:
+        radial-gradient(900px 600px at 82% 24%, rgba(68, 139, 211, .18), transparent 62%),
+        radial-gradient(760px 540px at 12% 92%, rgba(198, 151, 72, .15), transparent 66%),
+        linear-gradient(142deg, #070c16 0%, #0b1322 44%, #101d33 100%);
+      color: #f8f4ea;
+    }
+    .hero::before {
+      content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px);
+      background-size: clamp(48px, 6vw, 84px) clamp(48px, 6vw, 84px);
+      -webkit-mask-image: radial-gradient(ellipse at 58% 36%, #000 0%, transparent 74%);
+      mask-image: radial-gradient(ellipse at 58% 36%, #000 0%, transparent 74%);
+    }
+    .hero-glow { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+    .hero-glow::before, .hero-glow::after { content: ""; position: absolute; border-radius: 50%; }
+    .hero-glow::before {
+      width: 54vw; height: 54vw; min-width: 420px; min-height: 420px;
+      right: -17vw; top: -22vw;
+      background: radial-gradient(circle at 50% 50%, rgba(65, 151, 235, .18), rgba(65, 151, 235, .04) 42%, transparent 68%);
+      animation: drift 20s ease-in-out infinite alternate;
+    }
+    .hero-glow::after {
+      width: 48vw; height: 48vw; min-width: 390px; min-height: 390px;
+      left: -20vw; bottom: -25vw;
+      background: radial-gradient(circle at 50% 50%, rgba(217, 179, 108, .17), rgba(217, 179, 108, .04) 44%, transparent 70%);
+      animation: drift-reverse 24s ease-in-out infinite alternate;
+    }
+    @keyframes drift { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(-5%, 4%, 0) scale(1.06); } }
+    @keyframes drift-reverse { from { transform: translate3d(0, 0, 0) scale(1.04); } to { transform: translate3d(5%, -4%, 0) scale(.97); } }
+
+    .hero-inner {
+      position: relative; z-index: 1;
+      flex: 1; display: flex; flex-direction: column;
+      width: min(calc(100% - (var(--gutter) * 2)), var(--max-width));
+      margin-inline: auto;
+      padding-top: calc(var(--header-height) + clamp(54px, 8vh, 104px));
+      padding-bottom: 24px;
+    }
+    .hero-copy { max-width: 780px; margin-block: auto; padding-bottom: clamp(32px, 6vh, 64px); }
+    .hero-eyebrow {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 12px;
+      margin-bottom: 24px;
+    }
+    .eyebrow-status {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 7px 14px 7px 11px;
+      border: 1px solid rgba(217, 179, 108, .32);
+      border-radius: 999px;
+      background: rgba(217, 179, 108, .07);
+      color: var(--gold-light);
+      font-size: .76rem; font-weight: 600; letter-spacing: .09em;
+    }
+    .pulse-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--gold-light);
+      box-shadow: 0 0 0 0 rgba(240, 213, 157, .6);
+      animation: pulse 2.6s ease-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(240, 213, 157, .46); }
+      55% { box-shadow: 0 0 0 7px rgba(240, 213, 157, 0); }
+    }
+    .eyebrow-rule { width: 34px; height: 1px; background: rgba(240, 213, 157, .45); }
+    .eyebrow-en {
+      font-family: var(--font-latin); font-size: .69rem; letter-spacing: .24em;
+      text-transform: uppercase; color: rgba(248, 244, 234, .5);
+    }
+    .hero-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(3.15rem, 7.3vw, 6.4rem);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: .015em;
+      color: #fcf8ee;
+      text-wrap: balance;
+    }
+    .hero-title .line { display: block; }
+    .hero-title .line-2 { color: #fff9ea; }
+    .hero-title .ai {
+      display: inline-block;
+      margin-right: .12em;
+      font-family: var(--font-latin);
+      font-style: italic;
+      font-weight: 400;
+      letter-spacing: -.02em;
+      color: var(--gold-light);
+      transform: translateY(-.015em);
+    }
+    .hero-announce {
+      display: flex; align-items: center; gap: 15px;
+      margin: clamp(24px, 3.4vw, 36px) 0 14px;
+      font-family: var(--font-display);
+      font-size: clamp(1.22rem, 2vw, 1.72rem);
+      font-weight: 600;
+      line-height: 1.35;
+      letter-spacing: .14em;
+      color: var(--gold-light);
+    }
+    .hero-announce::before { content: ""; width: 34px; height: 1px; flex: none; background: var(--gold); }
+    .hero-desc {
+      max-width: 660px; margin: 0;
+      color: rgba(248, 244, 234, .67);
+      font-size: clamp(.96rem, 1.15vw, 1.06rem);
+      line-height: 1.9;
+      text-wrap: pretty;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 50px; padding: 0 22px;
+      border-radius: 999px; border: 1px solid transparent;
+      font-size: .92rem; font-weight: 600; letter-spacing: .04em;
+      text-decoration: none; cursor: pointer;
+      transition: transform .2s var(--ease-out), box-shadow .25s ease, background .2s ease, border-color .2s ease, color .2s ease;
+    }
+    .btn .icon { width: 18px; height: 18px; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0); }
+    .btn-primary {
+      background: var(--gold-light);
+      color: #1c1609;
+      box-shadow: 0 16px 36px -20px rgba(240, 213, 157, .75);
+    }
+    .btn-primary:hover { background: #f7dfad; box-shadow: 0 20px 42px -20px rgba(240, 213, 157, .85); }
+    .btn-ghost {
+      border-color: rgba(255, 255, 255, .22);
+      background: rgba(255, 255, 255, .055);
+      color: #f8f4ea;
+    }
+    .btn-ghost:hover { border-color: rgba(240, 213, 157, .58); background: rgba(255, 255, 255, .1); }
+    .btn-dark {
+      background: var(--ink); color: #fbf7ee;
+      box-shadow: 0 14px 30px -18px rgba(8, 13, 24, .75);
+    }
+    .btn-dark:hover { background: #17243d; box-shadow: 0 18px 36px -18px rgba(8, 13, 24, .8); }
+
+    .hero-art {
+      position: absolute; right: clamp(18px, 3.6vw, 60px); top: 50%;
+      width: clamp(360px, 36vw, 540px); aspect-ratio: 1;
+      transform: translateY(-50%);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .hero-art::before {
+      content: ""; position: absolute; inset: 4%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(217, 179, 108, .17), transparent 68%);
+      filter: blur(24px);
+    }
+    .seal { position: relative; width: 100%; height: auto; overflow: visible; }
+    .seal-rotor { transform-origin: 260px 260px; animation: seal-spin 54s linear infinite; }
+    @keyframes seal-spin { to { transform: rotate(360deg); } }
+    .seal-ring-text {
+      font-family: var(--font-latin); font-size: 12px; font-weight: 500;
+      letter-spacing: 1.8px; fill: rgba(236, 211, 161, .68); text-transform: uppercase;
+    }
+    .seal-ai { font-family: var(--font-latin); font-size: 148px; font-style: italic; font-weight: 400; fill: url(#goldGrad); }
+    .seal-cn { font-family: var(--font-display); font-size: 20px; font-weight: 600; letter-spacing: .28em; fill: #f5e3bf; }
+    .seal-en { font-family: var(--font-latin); font-size: 9.5px; letter-spacing: .32em; fill: rgba(245, 227, 191, .56); }
+    .seal-spark { fill: var(--gold-light); opacity: .75; }
+
+    .hero-footer {
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      padding-block: 24px 22px;
+      border-top: 1px solid rgba(255, 255, 255, .1);
+    }
+    .hero-stats { display: flex; align-items: center; gap: clamp(28px, 5vw, 58px); }
+    .stat { display: flex; align-items: baseline; gap: 10px; }
+    .stat strong {
+      font-family: var(--font-display); font-size: clamp(1.9rem, 3vw, 2.4rem);
+      font-weight: 500; line-height: 1; color: var(--gold-light);
+    }
+    .stat span { color: rgba(248, 244, 234, .5); font-size: .8rem; letter-spacing: .08em; }
+    .scroll-hint {
+      display: inline-flex; align-items: center; gap: 12px;
+      min-height: 44px; color: rgba(248, 244, 234, .6);
+      font-size: .78rem; letter-spacing: .16em; text-decoration: none;
+    }
+    .scroll-hint:hover { color: #fff; }
+    .scroll-line { position: relative; width: 1px; height: 32px; background: rgba(255, 255, 255, .2); overflow: hidden; }
+    .scroll-line::after {
+      content: ""; position: absolute; left: 0; top: -45%; width: 1px; height: 45%;
+      background: var(--gold-light); animation: scroll-drop 2.2s ease-in-out infinite;
+    }
+    @keyframes scroll-drop { 0% { top: -45%; } 65%, 100% { top: 105%; } }
+    .hero-marquee {
+      position: relative; z-index: 1; overflow: hidden;
+      border-top: 1px solid rgba(255, 255, 255, .08);
+      background: rgba(255, 255, 255, .018);
+    }
+    .marquee-track { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+    .marquee-group { display: flex; align-items: center; gap: 34px; padding: 14px 17px 14px 0; }
+    .marquee-item {
+      display: inline-flex; align-items: center; gap: 34px;
+      font-family: var(--font-display); font-size: .98rem; letter-spacing: .2em;
+      color: rgba(248, 244, 234, .34); white-space: nowrap;
+    }
+    .marquee-item .icon { width: 11px; height: 11px; color: var(--gold); opacity: .64; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* Winners */
+    .winners {
+      position: relative;
+      padding: clamp(74px, 9.4vw, 124px) 0 clamp(58px, 7vw, 96px);
+      background:
+        radial-gradient(760px 480px at 94% 0%, rgba(217, 179, 108, .14), transparent 64%),
+        var(--paper);
+    }
+    .section-head {
+      display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(260px, .75fr);
+      gap: clamp(24px, 4vw, 64px); align-items: end;
+    }
+    .section-label {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 12px;
+      margin: 0;
+      font-family: var(--font-latin); font-size: .68rem; letter-spacing: .24em;
+      text-transform: uppercase; color: #877a63;
+    }
+    .section-label .num { color: var(--gold-deep); }
+    .section-label .rule { width: 34px; height: 1px; background: rgba(21, 28, 43, .22); }
+    .section-title {
+      margin: 16px 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 5.2vw, 4.6rem);
+      font-weight: 600; line-height: 1.08; letter-spacing: .04em;
+      color: var(--text);
+    }
+    .section-lead {
+      margin: 0 0 8px;
+      font-size: clamp(.94rem, 1.15vw, 1.03rem); line-height: 1.9;
+      color: var(--muted);
+      text-wrap: pretty;
+    }
+    .section-lead strong { color: var(--text); font-weight: 600; }
+    .award-jump {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      margin-top: 30px;
+    }
+    .award-jump a {
+      display: inline-flex; align-items: center; gap: 9px;
+      min-height: 44px; padding: 0 16px;
+      border: 1px solid var(--line); border-radius: 999px;
+      background: rgba(255, 255, 255, .45);
+      color: var(--text); text-decoration: none;
+      font-size: .86rem; font-weight: 500;
+      transition: transform .2s var(--ease-out), background .2s ease, border-color .2s ease;
+    }
+    .award-jump a:hover { transform: translateY(-2px); background: #fff; border-color: rgba(180, 130, 52, .45); }
+    .chip-dot { width: 8px; height: 8px; flex: none; border-radius: 50%; background: var(--gold); }
+    .chip-dot--second { background: var(--silver); }
+    .chip-dot--third { background: var(--bronze); }
+    .chip-dot--excellent { background: var(--jade); }
+    .chip-count { font-family: var(--font-latin); font-size: .82rem; color: var(--muted); }
+
+    .award {
+      --award: var(--gold);
+      --award-soft: var(--gold-soft);
+      --award-ink: var(--gold-ink);
+      margin-top: clamp(50px, 6vw, 78px);
+    }
+    .award--second { --award: var(--silver); --award-soft: var(--silver-soft); --award-ink: var(--silver-ink); }
+    .award--third { --award: var(--bronze); --award-soft: var(--bronze-soft); --award-ink: var(--bronze-ink); }
+    .award--excellent { --award: var(--jade); --award-soft: var(--jade-soft); --award-ink: var(--jade-ink); }
+    .award-header {
+      display: flex; align-items: center; gap: 16px;
+      padding-bottom: 18px; margin-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+    .award-icon {
+      width: 54px; height: 54px; flex: none;
+      display: grid; place-items: center;
+      border: 1px solid rgba(21, 28, 43, .08); border-radius: 50%;
+      background: var(--award-soft); color: var(--award);
+    }
+    .award-icon .icon { width: 29px; height: 29px; }
+    .award-heading { flex: 1; min-width: 0; }
+    .award-en {
+      margin: 0;
+      font-family: var(--font-latin); font-size: .64rem; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--award-ink); opacity: .82;
+    }
+    .award-title {
+      margin: 3px 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 2.9vw, 2.5rem);
+      font-weight: 600; line-height: 1.1; letter-spacing: .08em;
+      color: var(--award-ink);
+    }
+    .award-count {
+      display: inline-flex; align-items: baseline; gap: 6px; white-space: nowrap;
+      margin: 0; color: var(--muted); font-size: .82rem;
+    }
+    .award-count strong { font-family: var(--font-display); font-size: 1.65rem; font-weight: 500; color: var(--award); }
+
+    .cards { display: grid; gap: clamp(14px, 1.8vw, 22px); }
+    .cards--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cards--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cards--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .work-card {
+      position: relative; isolation: isolate; overflow: hidden;
+      display: flex; flex-direction: column;
+      min-height: 236px;
+      padding: clamp(22px, 2.4vw, 30px);
+      border: 1px solid rgba(21, 28, 43, .1); border-radius: var(--radius);
+      background: var(--card); color: var(--text);
+      text-decoration: none;
+      box-shadow: 0 1px 0 rgba(255, 255, 255, .9) inset, 0 14px 34px -30px rgba(9, 15, 28, .48);
+      transition: transform .24s var(--ease-out), box-shadow .28s ease, border-color .24s ease;
+    }
+    .work-card::before {
+      content: ""; position: absolute; left: 24px; right: 24px; top: 0; height: 2px;
+      border-radius: 0 0 2px 2px;
+      background: linear-gradient(90deg, transparent, var(--award), transparent);
+      opacity: .6; transition: opacity .24s ease;
+    }
+    .work-card::after {
+      content: ""; position: absolute; right: -86px; bottom: -112px; z-index: -1;
+      width: 230px; height: 230px; border-radius: 50%;
+      background: radial-gradient(circle, var(--award-soft) 0%, transparent 70%);
+      opacity: 0; transition: opacity .28s ease;
+    }
+    .work-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--award);
+      box-shadow: 0 26px 48px -28px rgba(9, 15, 28, .42);
+    }
+    .work-card:hover::before { opacity: 1; }
+    .work-card:hover::after { opacity: .9; }
+    .work-card:active { transform: translateY(-2px) scale(.995); }
+    .work-card:focus-visible { outline: 3px solid var(--award); outline-offset: 4px; transform: translateY(-3px); }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: clamp(26px, 3vw, 40px); }
+    .card-rank {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-family: var(--font-latin); font-size: .84rem; letter-spacing: .08em;
+      color: var(--muted);
+    }
+    .card-rank::before { content: ""; width: 22px; height: 1px; background: var(--award); opacity: .75; }
+    .card-award {
+      display: inline-flex; align-items: center;
+      height: 30px; padding: 0 12px;
+      border-radius: 999px;
+      background: var(--award-soft); color: var(--award-ink);
+      font-size: .75rem; font-weight: 600; letter-spacing: .05em;
+    }
+    .winner-name {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.72rem, 2.5vw, 2.15rem);
+      font-weight: 600; line-height: 1.2; letter-spacing: .09em;
+      color: #111827;
+    }
+    .cards--2 .winner-name { font-size: clamp(2rem, 3.2vw, 2.85rem); }
+    .work-title {
+      margin: 10px 0 0;
+      color: #5d6472; font-size: .94rem; line-height: 1.78;
+      overflow-wrap: anywhere;
+      min-height: 3.56em;
+    }
+    .cards--2 .work-title { font-size: .98rem; }
+    .card-action {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      margin-top: auto; padding-top: 20px; border-top: 1px solid var(--line);
+    }
+    .action-label {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--award-ink); font-size: .86rem; font-weight: 600; letter-spacing: .04em;
+    }
+    .action-icon {
+      width: 40px; height: 40px; flex: none;
+      display: grid; place-items: center;
+      border-radius: 50%;
+      background: var(--award); color: #fff;
+      box-shadow: 0 10px 20px -14px var(--award);
+      transition: transform .22s var(--ease-out), box-shadow .22s ease;
+    }
+    .action-icon .icon { width: 18px; height: 18px; }
+    .work-card:hover .action-icon { transform: translate(2px, -2px); box-shadow: 0 14px 24px -13px var(--award); }
+    .list-end {
+      display: flex; align-items: center; gap: 14px;
+      margin-top: 38px;
+      color: var(--muted); font-size: .82rem; letter-spacing: .06em;
+    }
+    .list-end::before, .list-end::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+
+    /* Closing call to action */
+    .closing { padding: 0 0 clamp(72px, 9vw, 116px); background: var(--paper); }
+    .closing-card {
+      position: relative; isolation: isolate; overflow: hidden;
+      display: flex; align-items: center; justify-content: space-between; gap: 32px;
+      padding: clamp(28px, 4.8vw, 54px);
+      border-radius: 28px;
+      background: linear-gradient(125deg, #0a1120 0%, #101d33 58%, #162641 100%);
+      color: #fbf7ee;
+      box-shadow: 0 28px 60px -42px rgba(8, 13, 24, .7);
+    }
+    .closing-card::before {
+      content: ""; position: absolute; right: -120px; top: -170px; z-index: -1;
+      width: 430px; height: 430px; border-radius: 50%;
+      border: 1px solid rgba(240, 213, 157, .2);
+      box-shadow: 0 0 0 38px rgba(240, 213, 157, .035), 0 0 0 86px rgba(240, 213, 157, .025);
+    }
+    .closing-card::after {
+      content: ""; position: absolute; right: 10%; bottom: -160px; z-index: -1;
+      width: 360px; height: 360px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(217, 179, 108, .18), transparent 68%);
+    }
+    .closing .section-label { color: rgba(240, 213, 157, .7); }
+    .closing .section-label .rule { background: rgba(240, 213, 157, .3); }
+    .closing-title {
+      margin: 14px 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 3.6vw, 3.1rem);
+      font-weight: 600; line-height: 1.25; letter-spacing: .04em;
+      color: #fcf8ee;
+    }
+    .closing-actions { display: flex; flex-wrap: wrap; gap: 12px; flex: none; }
+    .closing .btn-primary { background: var(--gold-light); }
+    .closing .btn-primary:hover { background: #f8e0af; }
+
+    /* Footer */
+    .footer { position: relative; overflow: hidden; background: #070c16; color: #f7f2e7; }
+    .footer::before {
+      content: "AI"; position: absolute; right: -1.5vw; bottom: -18vw;
+      font-family: var(--font-latin); font-style: italic; font-size: 34vw; line-height: 1;
+      color: rgba(255, 255, 255, .024); pointer-events: none; user-select: none;
+    }
+    .footer-inner {
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr) auto;
+      gap: clamp(24px, 4vw, 64px); align-items: start;
+      padding-block: clamp(48px, 6vw, 72px) 36px;
+    }
+    .footer-brand { display: flex; align-items: center; gap: 14px; }
+    .footer-brand .brand-mark { width: 40px; height: 40px; flex: none; }
+    .footer-brand-name {
+      margin: 0; font-family: var(--font-display); font-size: 1.12rem;
+      font-weight: 600; letter-spacing: .08em; color: #f7f2e7;
+    }
+    .footer-brand-sub { margin: 3px 0 0; color: rgba(247, 242, 231, .46); font-size: .74rem; letter-spacing: .16em; }
+    .footer-note { margin: 0; color: rgba(247, 242, 231, .54); font-size: .8rem; line-height: 1.9; }
+    .footer-note strong { color: rgba(247, 242, 231, .78); font-weight: 500; }
+    .back-top {
+      display: inline-flex; align-items: center; gap: 9px;
+      min-height: 44px; color: rgba(247, 242, 231, .72);
+      font-size: .8rem; letter-spacing: .1em; text-decoration: none;
+    }
+    .back-top:hover { color: var(--gold-light); }
+    .back-top .icon { width: 16px; height: 16px; }
+    .footer-bottom {
+      position: relative; z-index: 1;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px;
+      padding-block: 18px 24px;
+      border-top: 1px solid rgba(255, 255, 255, .08);
+      color: rgba(247, 242, 231, .36); font-size: .72rem; letter-spacing: .08em;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed; left: 50%; bottom: 28px; z-index: 200;
+      max-width: min(92vw, 440px);
+      padding: 12px 20px; border-radius: 999px;
+      background: rgba(8, 13, 24, .94); color: #fbf7ee;
+      border: 1px solid rgba(240, 213, 157, .35);
+      box-shadow: 0 18px 44px -18px rgba(0, 0, 0, .65);
+      font-size: .86rem; letter-spacing: .03em;
+      opacity: 0; transform: translate(-50%, 14px); pointer-events: none;
+      transition: opacity .22s ease, transform .26s var(--ease-out);
+    }
+    .toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (max-width: 1160px) {
+      .hero-art { width: clamp(310px, 33vw, 390px); right: clamp(8px, 2vw, 28px); opacity: .88; }
+      .cards--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 1040px) {
+      .hero-art { display: none; }
+      .hero-copy { max-width: 860px; }
+    }
+    @media (max-width: 900px) {
+      .section-head { grid-template-columns: 1fr; gap: 18px; }
+      .section-lead { max-width: 660px; }
+      .footer-inner { grid-template-columns: 1fr auto; }
+      .footer-note { grid-column: 1 / -1; grid-row: 2; max-width: 780px; }
+      .back-top { grid-column: 2; grid-row: 1; align-self: center; }
+      .cards--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 760px) {
+      :root { --header-height: 64px; }
+      .brand { font-size: .84rem; gap: 9px; }
+      .brand-mark { width: 30px; height: 30px; }
+      .brand-mark .icon { width: 17px; height: 17px; }
+      .nav-link { display: none; }
+      .nav-share { padding-inline: 14px; }
+      .hero-inner { padding-top: calc(var(--header-height) + 56px); }
+      .hero-desc { font-size: .93rem; line-height: 1.85; }
+      .hero-stats { gap: 26px; }
+      .stat { gap: 7px; }
+      .stat span { font-size: .74rem; }
+      .scroll-hint { display: none; }
+      .hero-glow::before, .hero-glow::after { animation: none; }
+      .cards--2, .cards--3, .cards--4 { grid-template-columns: 1fr; }
+      .work-card { min-height: 222px; }
+      .cards--2 .winner-name { font-size: 2.2rem; }
+      .closing-card { flex-direction: column; align-items: flex-start; }
+      .closing-actions { width: 100%; }
+      .closing-actions .btn { flex: 1; }
+      .footer-inner { grid-template-columns: 1fr; }
+      .back-top { grid-column: auto; grid-row: auto; justify-self: start; }
+      .footer-note { grid-column: auto; grid-row: auto; }
+    }
+    @media (max-width: 420px) {
+      .brand-name { max-width: 11.5em; overflow: hidden; text-overflow: ellipsis; }
+      .nav-share { padding-inline: 12px; }
+      .hero-actions .btn { flex: 1; }
+      .eyebrow-en { display: none; }
+      .eyebrow-rule { display: none; }
+      .hero-title { font-size: clamp(2.8rem, 15vw, 3.5rem); }
+      .card-top { margin-bottom: 28px; }
+      .list-end { font-size: .76rem; }
+    }
+    @media (max-width: 340px) {
+      .brand-name { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-glow::before, .hero-glow::after, .seal-rotor, .marquee-track, .pulse-dot, .scroll-line::after { animation: none; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-spark" viewBox="0 0 24 24">
+      <path d="M12 2.6c.5 5.7 3.7 8.9 9.4 9.4-5.7.5-8.9 3.7-9.4 9.4-.5-5.7-3.7-8.9-9.4-9.4 5.7-.5 8.9-3.7 9.4-9.4Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24">
+      <path d="M12 5v14m0 0 6-6m-6 6-6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5m0 0 6 6m-6-6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24">
+      <path d="M12 15V3m0 0L8 7m4-4 4 4M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-award" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="12.25" fill="none" stroke="currentColor" stroke-width="1.3"/>
+      <circle cx="16" cy="16" r="8.9" fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="1.4 3.3" opacity=".55"/>
+      <path d="M16 8.2c.38 4.42 2.4 6.44 6.82 6.82-4.42.38-6.44 2.4-6.82 6.82-.38-4.42-2.4-6.44-6.82-6.82 4.42-.38 6.44-2.4 6.82-6.82Z" fill="currentColor"/>
+      <circle cx="24.7" cy="8.5" r="1.1" fill="currentColor" opacity=".7"/>
+      <circle cx="7.8" cy="23.3" r=".75" fill="currentColor" opacity=".55"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#winners">跳到获奖名单</a>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="AI创意应用科普挑战赛，返回页面顶部">
+      <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-spark"></use></svg></span>
+      <span class="brand-name">AI创意应用科普挑战赛</span>
+    </a>
+    <nav class="top-nav" aria-label="页面导航">
+      <a class="nav-link" href="#winners">获奖名单</a>
+      <button class="nav-share" type="button" data-share aria-label="分享本展示页">
+        <svg class="icon" aria-hidden="true"><use href="#i-share"></use></svg>
+        <span>分享</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-status"><span class="pulse-dot" aria-hidden="true"></span>获奖名单正式公布</span>
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span class="eyebrow-en">Award Showcase</span>
+          </div>
+          <h1 class="hero-title" id="page-title" aria-label="AI创意应用科普挑战赛">
+            <span class="line"><span class="ai" aria-hidden="true">AI</span>创意应用</span>
+            <span class="line line-2">科普挑战赛</span>
+          </h1>
+          <p class="hero-announce">获奖名单 · 作品展示</p>
+          <p class="hero-desc">从校园服务到出行、健康与内容创作，看见 AI 创意走进真实生活。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#winners">
+              浏览获奖作品
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+            </a>
+            <button class="btn btn-ghost" type="button" data-share>
+              <svg class="icon" aria-hidden="true"><use href="#i-share"></use></svg>
+              分享页面
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg class="seal" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f7dfad"/>
+                <stop offset=".5" stop-color="#d5ae66"/>
+                <stop offset="1" stop-color="#9f712c"/>
+              </linearGradient>
+              <radialGradient id="sealBg" cx="50%" cy="45%" r="60%">
+                <stop offset="0" stop-color="rgba(240, 213, 157, .11)"/>
+                <stop offset=".55" stop-color="rgba(240, 213, 157, .025)"/>
+                <stop offset="1" stop-color="rgba(240, 213, 157, 0)"/>
+              </radialGradient>
+              <path id="sealPath" d="M260,66 a194,194 0 1 1 0,388 a194,194 0 1 1 0,-388"/>
+            </defs>
+            <circle cx="260" cy="260" r="243" fill="url(#sealBg)" stroke="rgba(236, 211, 161, .24)" stroke-width="1"/>
+            <circle cx="260" cy="260" r="219" fill="none" stroke="rgba(236, 211, 161, .3)" stroke-width="1" stroke-dasharray="2 10"/>
+            <circle cx="260" cy="260" r="165" fill="rgba(255, 255, 255, .018)" stroke="rgba(236, 211, 161, .24)" stroke-width="1"/>
+            <g class="seal-rotor">
+              <text class="seal-ring-text">
+                <textPath href="#sealPath" startOffset="0" textLength="1195" lengthAdjust="spacing">AI CREATIVE APPLICATION · AWARD SHOWCASE ·</textPath>
+              </text>
+            </g>
+            <g transform="translate(260 258)">
+              <text x="0" y="20" text-anchor="middle" class="seal-ai">AI</text>
+              <text x="0" y="59" text-anchor="middle" class="seal-cn">创意应用</text>
+              <text x="0" y="94" text-anchor="middle" class="seal-en">AWARD SHOWCASE</text>
+            </g>
+            <use href="#i-spark" x="245" y="98" width="30" height="30" class="seal-spark"/>
+            <circle cx="260" cy="401" r="2" fill="#e8c47c" opacity=".8"/>
+            <circle cx="410" cy="260" r="1.6" fill="#e8c47c" opacity=".5"/>
+            <circle cx="110" cy="260" r="1.6" fill="#e8c47c" opacity=".5"/>
+          </svg>
+        </div>
+
+        <div class="hero-footer">
+          <div class="hero-stats" aria-label="获奖作品概览">
+            <div class="stat"><strong>12</strong><span>件获奖作品</span></div>
+            <div class="stat"><strong>04</strong><span>个奖项类别</span></div>
+          </div>
+          <a class="scroll-hint" href="#winners" aria-label="向下浏览获奖名单">
+            <span>向下浏览</span>
+            <span class="scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="marquee-item">创意<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">应用<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">科普<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">探索<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">想象<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">实践<svg class="icon"><use href="#i-spark"></use></svg></span>
+          </div>
+          <div class="marquee-group">
+            <span class="marquee-item">创意<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">应用<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">科普<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">探索<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">想象<svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span class="marquee-item">实践<svg class="icon"><use href="#i-spark"></use></svg></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="winners" id="winners" aria-labelledby="winners-title">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="section-label"><span class="num">01</span><span class="rule" aria-hidden="true"></span>Winners &amp; Works</p>
+            <h2 class="section-title" id="winners-title">获奖名单</h2>
+          </div>
+          <p class="section-lead"><strong>十二件作品，四组奖项。</strong>点击任意作品卡片，即可在新窗口打开对应作品。</p>
+        </header>
+
+        <nav class="award-jump" aria-label="按奖项快速跳转">
+          <a href="#first-prize"><span class="chip-dot" aria-hidden="true"></span>一等奖<span class="chip-count">2</span></a>
+          <a href="#second-prize"><span class="chip-dot chip-dot--second" aria-hidden="true"></span>二等奖<span class="chip-count">3</span></a>
+          <a href="#third-prize"><span class="chip-dot chip-dot--third" aria-hidden="true"></span>三等奖<span class="chip-count">4</span></a>
+          <a href="#excellent-prize"><span class="chip-dot chip-dot--excellent" aria-hidden="true"></span>优秀奖<span class="chip-count">3</span></a>
+        </nav>
+
+        <section class="award award--first" id="first-prize" aria-labelledby="first-title">
+          <header class="award-header">
+            <span class="award-icon" aria-hidden="true"><svg class="icon"><use href="#i-award"></use></svg></span>
+            <div class="award-heading">
+              <p class="award-en">First Prize</p>
+              <h3 class="award-title" id="first-title">一等奖</h3>
+            </div>
+            <p class="award-count"><strong>2</strong>件作品</p>
+          </header>
+          <div class="cards cards--2">
+            <a class="work-card" href="https://campus-qa-aid.app.workbuddy.host/?sharecode=AUVF4YN66Y" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">01</span>
+                <span class="card-award">一等奖</span>
+              </div>
+              <h4 class="winner-name">李鸿林</h4>
+              <p class="work-title">01 校园答疑 / 中职院校园答疑智能体</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+            <a class="work-card" href="https://campus-activity-planner-73180.app.workbuddy.host/?sharecode=5YTGCG3OTM" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">02</span>
+                <span class="card-award">一等奖</span>
+              </div>
+              <h4 class="winner-name">谢皓</h4>
+              <p class="work-title">校园活动策划｜校园活动策划与执行落地方案</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+          </div>
+        </section>
+
+        <section class="award award--second" id="second-prize" aria-labelledby="second-title">
+          <header class="award-header">
+            <span class="award-icon" aria-hidden="true"><svg class="icon"><use href="#i-award"></use></svg></span>
+            <div class="award-heading">
+              <p class="award-en">Second Prize</p>
+              <h3 class="award-title" id="second-title">二等奖</h3>
+            </div>
+            <p class="award-count"><strong>3</strong>件作品</p>
+          </header>
+          <div class="cards cards--3">
+            <a class="work-card" href="https://zspt-campus-guide.app.workbuddy.host/?sharecode=6Z7S2C7KJR" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">03</span>
+                <span class="card-award">二等奖</span>
+              </div>
+              <h4 class="winner-name">谭智轩</h4>
+              <p class="work-title">校园事务查询与办事指引</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+            <a class="work-card" href="https://xiangshan-roam.app.workbuddy.host/?sharecode=CHO7N6M5C4" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">04</span>
+                <span class="card-award">二等奖</span>
+              </div>
+              <h4 class="winner-name">李文泽</h4>
+              <p class="work-title">校园导览与周边探索规划</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+            <a class="work-card" href="https://campus-qa-assistant-93377.app.workbuddy.host/?sharecode=W3HOJ7SW5I" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">05</span>
+                <span class="card-award">二等奖</span>
+              </div>
+              <h4 class="winner-name">林建富</h4>
+              <p class="work-title">校园答疑智能体</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+          </div>
+        </section>
+
+        <section class="award award--third" id="third-prize" aria-labelledby="third-title">
+          <header class="award-header">
+            <span class="award-icon" aria-hidden="true"><svg class="icon"><use href="#i-award"></use></svg></span>
+            <div class="award-heading">
+              <p class="award-en">Third Prize</p>
+              <h3 class="award-title" id="third-title">三等奖</h3>
+            </div>
+            <p class="award-count"><strong>4</strong>件作品</p>
+          </header>
+          <div class="cards cards--4">
+            <a class="work-card" href="https://4mnzzryxwxa5p.doubao.link/app/app_17ken68wchn?use_xbridge3=true&amp;loader_name=forest&amp;need_sec_link=1&amp;sec_link_scene=im&amp;theme=light" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">06</span>
+                <span class="card-award">三等奖</span>
+              </div>
+              <h4 class="winner-name">巫金源</h4>
+              <p class="work-title">中职院校校园答疑智能体</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+            <a class="work-card" href="https://a5bfb784fe1722e3f.app.workbuddy.host/?sharecode=Q45YVTIFQG" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">07</span>
+                <span class="card-award">三等奖</span>
+              </div>
+              <h4 class="winner-name">梁倚文</h4>
+              <p class="work-title">按时服药提醒与超时关怀</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+            <a class="work-card" href="https://medcare-reminder.app.workbuddy.host/?sharecode=SC2FGGOEEH" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">08</span>
+                <span class="card-award">三等奖</span>
+              </div>
+              <h4 class="winner-name">蔡信奋</h4>
+              <p class="work-title">按时服药提醒与超时关怀应用——作品名：康伴用药</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+            <a class="work-card" href="https://zspt-qa.app.workbuddy.host/?sharecode=GQ5T7PBU3O" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">09</span>
+                <span class="card-award">三等奖</span>
+              </div>
+              <h4 class="winner-name">陈传飞</h4>
+              <p class="work-title">校园答疑</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+          </div>
+        </section>
+
+        <section class="award award--excellent" id="excellent-prize" aria-labelledby="excellent-title">
+          <header class="award-header">
+            <span class="award-icon" aria-hidden="true"><svg class="icon"><use href="#i-award"></use></svg></span>
+            <div class="award-heading">
+              <p class="award-en">Excellence Award</p>
+              <h3 class="award-title" id="excellent-title">优秀奖</h3>
+            </div>
+            <p class="award-count"><strong>3</strong>件作品</p>
+          </header>
+          <div class="cards cards--3">
+            <a class="work-card" href="https://affcad549fcb4bb62.app.workbuddy.host/?sharecode=5JS74TYLAI" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">10</span>
+                <span class="card-award">优秀奖</span>
+              </div>
+              <h4 class="winner-name">张春燕</h4>
+              <p class="work-title">拾程 TripWeaver · AI 攻略行程整理师</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+            <a class="work-card" href="https://trip-planner-47803.app.workbuddy.host/?sharecode=AL333U37MF" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">11</span>
+                <span class="card-award">优秀奖</span>
+              </div>
+              <h4 class="winner-name">胡明</h4>
+              <p class="work-title">旅游攻略解析与行程编排</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+            <a class="work-card" href="https://vibecut-studio.app.workbuddy.host/?sharecode=EGONJWQHN2" target="_blank" rel="noopener noreferrer">
+              <div class="card-top">
+                <span class="card-rank">12</span>
+                <span class="card-award">优秀奖</span>
+              </div>
+              <h4 class="winner-name">陈泳强</h4>
+              <p class="work-title">短视频全流程生产工作台</p>
+              <span class="card-action">
+                <span class="action-label">打开作品<span class="sr-only">（在新窗口打开）</span></span>
+                <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up-right"></use></svg></span>
+              </span>
+            </a>
+          </div>
+        </section>
+
+        <p class="list-end">以上为全部获奖作品 · 共 12 件</p>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="container">
+        <div class="closing-card">
+          <div>
+            <p class="section-label"><span class="rule" aria-hidden="true"></span>Spread the Word</p>
+            <h2 class="closing-title" id="closing-title">让好创意，被更多人看见。</h2>
+          </div>
+          <div class="closing-actions">
+            <button class="btn btn-primary" type="button" data-share>
+              <svg class="icon" aria-hidden="true"><use href="#i-share"></use></svg>
+              分享展示页
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-spark"></use></svg></span>
+        <div>
+          <p class="footer-brand-name">AI创意应用科普挑战赛</p>
+          <p class="footer-brand-sub">获奖名单 · 作品展示</p>
+        </div>
+      </div>
+      <p class="footer-note"><strong>信息说明：</strong>本页仅展示获奖者姓名、作品名称与作品链接，不含学号、班级及联系方式。作品链接由参赛者提供，作品版权归各创作者所有；外部链接的可访问性以对应平台为准。</p>
+      <a class="back-top" href="#top">
+        回到顶部
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+      </a>
+    </div>
+    <div class="container footer-bottom">
+      <span>AI创意应用科普挑战赛 · 获奖作品展示</span>
+      <span>信息整理自作品收集表</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript><style>[data-share]{display:none!important}</style></noscript>
+
+  <script>
+    (() => {
+      const topbar = document.getElementById('topbar');
+      const updateHeader = () => {
+        if (!topbar) return;
+        topbar.classList.toggle('is-scrolled', window.scrollY > 24);
+      };
+      updateHeader();
+      window.addEventListener('scroll', updateHeader, { passive: true });
+
+      const toast = document.getElementById('toast');
+      let toastTimer;
+      const showToast = (message) => {
+        if (!toast) return;
+        window.clearTimeout(toastTimer);
+        toast.textContent = message;
+        toast.classList.add('is-visible');
+        toastTimer = window.setTimeout(() => toast.classList.remove('is-visible'), 2600);
+      };
+
+      const copyCurrentUrl = async () => {
+        const url = window.location.href.split('#')[0];
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(url);
+            return true;
+          }
+        } catch (error) {
+          /* Fall back to the legacy copy path below. */
+        }
+        const input = document.createElement('textarea');
+        input.value = url;
+        input.setAttribute('readonly', '');
+        input.style.position = 'fixed';
+        input.style.top = '-1000px';
+        input.style.opacity = '0';
+        document.body.appendChild(input);
+        input.focus();
+        input.select();
+        let copied = false;
+        try { copied = document.execCommand('copy'); } catch (error) { copied = false; }
+        input.remove();
+        return copied;
+      };
+
+      const sharePage = async () => {
+        const url = window.location.href.split('#')[0];
+        const shareData = {
+          title: document.title,
+          text: 'AI创意应用科普挑战赛 · 获奖名单与作品展示',
+          url
+        };
+        if (typeof navigator.share === 'function') {
+          try {
+            await navigator.share(shareData);
+            return;
+          } catch (error) {
+            if (error && error.name === 'AbortError') return;
+          }
+        }
+        const copied = await copyCurrentUrl();
+        showToast(copied ? '展示页链接已复制' : '复制失败，请手动复制地址栏链接');
+      };
+
+      document.querySelectorAll('[data-share]').forEach((button) => {
+        button.addEventListener('click', sharePage);
+      });
+    })();
+  </script>
+</body>
+</html>
