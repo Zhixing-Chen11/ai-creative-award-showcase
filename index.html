@@ -90,7 +90,10 @@
       transition: top .2s ease;
     }
     .skip-link:focus { top: 14px; outline: 3px solid #fff; outline-offset: 3px; }
-    :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    :focus-visible { outline: 3px solid #17243d; outline-offset: 4px; }
+    .topbar :focus-visible, .hero :focus-visible, .closing :focus-visible, .footer :focus-visible {
+      outline-color: var(--gold-light);
+    }
 
     /* Top navigation */
     .topbar {
@@ -364,9 +367,9 @@
       display: flex; align-items: center; flex-wrap: wrap; gap: 12px;
       margin: 0;
       font-family: var(--font-latin); font-size: .68rem; letter-spacing: .24em;
-      text-transform: uppercase; color: #877a63;
+      text-transform: uppercase; color: #6f6451;
     }
-    .section-label .num { color: var(--gold-deep); }
+    .section-label .num { color: #8b6424; }
     .section-label .rule { width: 34px; height: 1px; background: rgba(21, 28, 43, .22); }
     .section-title {
       margin: 16px 0 0;
@@ -427,7 +430,7 @@
     .award-en {
       margin: 0;
       font-family: var(--font-latin); font-size: .64rem; letter-spacing: .22em;
-      text-transform: uppercase; color: var(--award-ink); opacity: .82;
+      text-transform: uppercase; color: var(--award-ink);
     }
     .award-title {
       margin: 3px 0 0;
@@ -477,7 +480,7 @@
     .work-card:hover::before { opacity: 1; }
     .work-card:hover::after { opacity: .9; }
     .work-card:active { transform: translateY(-2px) scale(.995); }
-    .work-card:focus-visible { outline: 3px solid var(--award); outline-offset: 4px; transform: translateY(-3px); }
+    .work-card:focus-visible { outline: 3px solid var(--award-ink); outline-offset: 4px; transform: translateY(-3px); }
     .card-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: clamp(26px, 3vw, 40px); }
     .card-rank {
       display: inline-flex; align-items: center; gap: 9px;
@@ -586,7 +589,7 @@
       margin: 0; font-family: var(--font-display); font-size: 1.12rem;
       font-weight: 600; letter-spacing: .08em; color: #f7f2e7;
     }
-    .footer-brand-sub { margin: 3px 0 0; color: rgba(247, 242, 231, .46); font-size: .74rem; letter-spacing: .16em; }
+    .footer-brand-sub { margin: 3px 0 0; color: rgba(247, 242, 231, .55); font-size: .74rem; letter-spacing: .16em; }
     .footer-note { margin: 0; color: rgba(247, 242, 231, .54); font-size: .8rem; line-height: 1.9; }
     .footer-note strong { color: rgba(247, 242, 231, .78); font-weight: 500; }
     .back-top {
@@ -601,7 +604,7 @@
       display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px;
       padding-block: 18px 24px;
       border-top: 1px solid rgba(255, 255, 255, .08);
-      color: rgba(247, 242, 231, .36); font-size: .72rem; letter-spacing: .08em;
+      color: rgba(247, 242, 231, .55); font-size: .72rem; letter-spacing: .08em;
     }
 
     /* Toast */
