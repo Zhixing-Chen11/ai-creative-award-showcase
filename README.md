@@ -24,3 +24,9 @@
 ```
 
 `og-cover.png` 为社交平台分享封面。作品链接由参赛者提供，版权归各创作者所有。
+
+## 给 WorkBuddy 部署
+
+- 部署包直链：<https://zhixing-chen11.github.io/ai-creative-award-showcase/ai-creative-award-showcase-workbuddy.zip>
+- 部署说明：<https://zhixing-chen11.github.io/ai-creative-award-showcase/WORKBUDDY_DEPLOY.md>
+- 页面源码：<https://zhixing-chen11.github.io/ai-creative-award-showcase/index.html>
